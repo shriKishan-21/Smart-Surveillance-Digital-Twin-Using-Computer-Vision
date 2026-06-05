@@ -1,0 +1,99 @@
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# ==========================
+# VS Code
+# ==========================
+
+.vscode/
+
+# ==========================
+# Jupyter
+# ==========================
+
+.ipynb_checkpoints/
+
+# ==========================
+# OS Files
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Logs
+# ==========================
+
+*.log
+
+# ==========================
+# Build / Cache
+# ==========================
+
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Deep Learning Models
+# ==========================
+
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pb
+
+# ==========================
+# Face Embeddings
+# ==========================
+
+Database/embeddings/*.pkl
+
+# ==========================
+# Generated Events
+# ==========================
+
+Database/events.json
+
+# ==========================
+# Large Datasets
+# ==========================
+
+Data/faces/
+Data/videos/
+Data/images/
+
+# Keep folder structure
+!Data/faces/.gitkeep
+!Data/videos/.gitkeep
+!Data/images/.gitkeep
+
+# ==========================
+# Streamlit Cache
+# ==========================
+
+.streamlit/
+
+# ==========================
+# Environment Variables
+# ==========================
+
+.env
+
+# ==========================
+# Testing Output
+# ==========================
+
+outputs/
+results/
